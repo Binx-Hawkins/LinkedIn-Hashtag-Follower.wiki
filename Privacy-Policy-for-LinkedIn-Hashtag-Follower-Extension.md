@@ -1,6 +1,3 @@
-# Privacy Policy for LinkedIn Hashtag Follower Extension
-
-
 
 ## 1. Data Collection
 This extension does not collect, store, or transmit any personal information or browsing data from users. The extension operates entirely within your browser and does not send any data to external servers.
